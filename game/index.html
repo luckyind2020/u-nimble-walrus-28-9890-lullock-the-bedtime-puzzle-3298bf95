@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lullock — the bedtime puzzle that dims you to sleep</title>
+<link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <main id="stage">
+    <canvas id="sky" width="800" height="600" aria-label="Lullock puzzle: three slow rings of stars around a moon"></canvas>
+    <div id="dusk" aria-hidden="true"></div>
+
+    <p id="hint">turn the rings until the stars gather above the moon</p>
+    <button id="soundBtn" type="button" aria-pressed="false">sound: off</button>
+
+    <section id="begin" class="veil">
+      <div class="card">
+        <h1>Lullock</h1>
+        <p class="tagline">a slow puzzle for switching off</p>
+        <p>Three rings turn around the moon. Drag a ring, or pick one
+           with the arrow keys, and turn it slowly until every star
+           gathers on the sleep line above the moon.</p>
+        <p>There is no score, no timer, nothing to win. As the stars
+           gather, the room dims and the hum quiets. When the last star
+           settles, breathe with the circle — and sleep well.</p>
+        <button id="beginBtn" type="button">begin the wind-down</button>
+        <p class="fine">plays with mouse or keyboard &middot; sound is soft and optional</p>
+      </div>
+    </section>
+
+    <section id="breath" class="veil hidden" aria-live="polite">
+      <div class="card breath-card">
+        <div id="breathCircle"></div>
+        <p id="breathText">breathe in&hellip;</p>
+        <p class="fine">three slow breaths, then rest</p>
+      </div>
+    </section>
+
+    <section id="end" class="veil hidden">
+      <div class="card">
+        <h2>good night</h2>
+        <p>The stars are gathered and the room is dark.
+           Put the screen down when you are ready.</p>
+        <button id="againBtn" type="button">play again</button>
+      </div>
+    </section>
+  </main>
+  <script type="module" src="./lullock.js"></script>
+</body>
+</html>
